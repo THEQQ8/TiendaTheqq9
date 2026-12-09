@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Tiendita de Ponchito</title>
+</head>
+<body>
+
+  <header>
+    <center>
+    <h1>Tiendita de Ponchito</h1>
+    <p>Contáctanos o haz tu pedido</p>
+        <br>
+        <hr>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="informacion.html">Información</a> |
+            <a href="productos.html">Productos</a> |
+            <a href="categorias.html">Categorías</a> |
+            <a href="contacto.html">Contacto</a>
+        </nav>
+        <br>
+        <hr>
+    </center>
+  </header>
+
+  <main>
+
+    <section id="datos-contacto">
+      <h2>Información de contacto</h2>
+      <ul>
+        <li><strong>Dirección:</strong> Calle Principal #123, Col. Centro (a la vuelta de la esquina).</li>
+        <li><strong>Teléfono / WhatsApp:</strong> <a href="tel:+520000000000">+52 (000) 000-0000</a></li>
+        <li><strong>Correo electrónico:</strong> <a href="mailto:contacto@tienditadeponchito.com">contacto@tienditadeponchito.com</a></li>
+        <li><strong>Redes sociales:</strong> @TienditaDePonchito</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <section id="horarios-pagos">
+      <h2>Horarios y formas de pago</h2>
+
+      <h3>Horario de atención</h3>
+      <ul>
+        <li><strong>Lunes a Sábado:</strong> 7:30 a.m. – 9:30 p.m.</li>
+        <li><strong>Domingos:</strong> 8:30 a.m. – 7:00 p.m.</li>
+      </ul>
+
+      <h3>Métodos de pago y servicios</h3>
+      <ul>
+        <li>Efectivo en tienda y contra entrega.</li>
+        <li>Transferencia bancaria (SPEI).</li>
+        <li>Pedidos por WhatsApp con entrega a domicilio en la colonia.</li>
+        <li>Recargas telefónicas y pago de servicios básicos.</li>
+      </ul>
+    </section>
+
+    <hr>
+
+   
+    <section id="formulario-contacto">
+      <h2>Envíanos un mensaje o pedido</h2>
+      <p>Completa los datos y te responderemos lo antes posible.</p>
+
+      <form action="#" method="post">
+        <div>
+          <label for="nombre">Nombre completo:</label><br>
+          <input type="text" id="nombre" name="nombre" placeholder="Nombre del cliente" required>
+        </div>
+        <br>
+
+        <div>
+          <label for="telefono">Teléfono / WhatsApp:</label><br>
+          <input type="tel" id="telefono" name="telefono" placeholder="Ej. 771 123 4567" required>
+        </div>
+        <br>
+
+        <div>
+          <label for="motivo">Motivo del mensaje:</label><br>
+          <select id="motivo" name="motivo">
+            <option value="pedido">Hacer un pedido a domicilio</option>
+            <option value="disponibilidad">Consultar disponibilidad de producto</option>
+            <option value="recarga">Solicitar recarga telefónica</option>
+            <option value="comentario">Duda o sugerencia</option>
+          </select>
+        </div>
+        <br>
+
+        <div>
+          <label for="direccion-entrega">Dirección de entrega (opcional):</label><br>
+          <input type="text" id="direccion-entrega" name="direccion_entrega" placeholder="Calle, número y referencias">
+        </div>
+        <br>
+
+        <div>
+          <label for="mensaje">Lista de productos o mensaje:</label><br>
+          <textarea id="mensaje" name="mensaje" rows="5" cols="40" placeholder="Escribe aquí los productos que necesitas o tu consulta..." required></textarea>
+        </div>
+        <br>
+
+        <button type="submit">Enviar mensaje</button>
+        <button type="reset">Limpiar formulario</button>
+      </form>
+    </section>
+
+    <hr>
+
+   
+
+  </main>
+
+  <footer>
+    <p><strong>Tiendita de Ponchito</strong> — ¡Todo lo que necesitas, a la vuelta de la esquina!</p>
+  </footer>
+
+</body>
+</html>
